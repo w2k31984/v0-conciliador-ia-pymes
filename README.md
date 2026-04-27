@@ -2,6 +2,9 @@
 
 Plataforma de conciliacion financiera impulsada por inteligencia artificial, disenada para pequenas y medianas empresas. La aplicacion automatiza el cruce de facturas contra movimientos bancarios, proporciona una tabla de conciliacion con puntuacion de confianza por registro y presenta los insights generados por el agente IA, todo desde un panel responsivo y bilingue (espanol / ingles).
 
+Sitio del proyecto en demo.
+https://v0-conciliador-ia-pymes.vercel.app/
+
 ---
 
 ## Funcionalidades
